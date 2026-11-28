@@ -1,6 +1,6 @@
-# Bộ nhân mul16 sudo apt install vim – <Le Hong An>, <77482403504>
+Bộ nhân mul16 sudo apt install vim – <Le Hong An>, <77482403504>
 
-Repo `lab3-<MSSV>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
+Repo `lab3-<77482403504>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 
 | Thư mục | Nội dung |
 |---|---|
