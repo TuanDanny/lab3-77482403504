@@ -15,7 +15,7 @@ module mul16 #(
     input  logic            req_valid,
     output logic             req_ready,
     input  logic  [W-1:0]     a,
-    input  logic  [2W-1:0]   b,
+    input  logic  [2*W-1:0]   b,
     // phia ket qua
     output logic             resp_valid,
     input  logic            resp_ready,

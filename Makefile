@@ -11,7 +11,7 @@ A ?= 13
 B ?= 11
 W ?= 4
 
-.PHONY: help lint sim sim-icarus wave trace logs count
+.PHONY: help lint sim sim-icarus wave trace logs count clean
 
 help:
 	@echo "make lint        kiem tra RTL bang Verilator"
@@ -29,7 +29,7 @@ lint:
 sim:
 	@mkdir -p sim
 	verilator --binary --timing --trace -Wno-fatal -j 0 --top-module $(TB_TOP) -Mdir sim/obj $(RTL) $(TB)
-	./sim/obj/V$(TOP)
+	./sim/obj/V$(TB_TOP)
 
 sim/$(TB_TOP).vvp: $(RTL) $(TB)
 	@mkdir -p sim
